@@ -17,11 +17,12 @@
 ## 📁 Project Structure
 
 ```
-Sensor-Signal-Conditioning/
+Sensor-Signal-Conditioning-Circuit/
 │
-├── Simulink/          # Simulink block diagram models
-├── Hardware/          # Circuit photos & oscilloscope captures
-├── Report/            # Phase 1 & Phase 2 reports (PDF)
+├── Simulink/              # Simulink block diagram models
+├── Picture_For_Output/    # Circuit photo, block diagram & oscilloscope captures
+├── Presentation/          # Project slides (PPTX)
+├── Report/                # Phase 1 & Phase 2 reports (PDF)
 └── README.md
 ```
 
@@ -30,6 +31,13 @@ Sensor-Signal-Conditioning/
 ## 📌 Abstract
 
 This project designs a four-stage signal conditioning circuit for a **K-Type thermocouple** sensor producing signals in the microvolt range. The circuit amplifies, filters, and scales the raw sensor output to a clean **0–5 V** usable signal, verified through Simulink simulation and physical breadboard implementation.
+
+---
+
+## 📸 Hardware
+
+![Breadboard circuit](Picture_For_Output/The_Circuit.png)
+![Oscilloscope capture](Picture_For_Output/oscilloscope_Output%282%29.png)
 
 ---
 
@@ -155,13 +163,13 @@ Non-inverting amplifier configuration:
 
 ## 👥 Team
 
-| Name | ID | Contribution |
-|---|---|---|
-| Mohammed Soliman | 202402280 | Sensor selection & analysis, Proteus design |
-| Mohamed Tamer | 202400792 | Hardware implementation & testing |
-| Omar Ihab Fared Abdo | 202401437 | Block diagram design, simulation, documentation |
-| Ahmed Akef | 202401486 | Signal analysis, waveform verification, calculations |
-| Karim Assem | 202400688 | Report writing, hardware testing, simulation |
+| Name | Contribution |
+|---|---|
+| Mohammed Soliman | Sensor selection & analysis, Proteus design |
+| Mohamed Tamer | Hardware implementation & testing |
+| Omar Ihab Fared Abdo | Block diagram design, simulation, documentation |
+| Ahmed Akef | Signal analysis, waveform verification, calculations |
+| Karim Assem | Report writing, hardware testing, simulation |
 
 Undergraduate project — Communications & Information Engineering Dept.
 **University of Science and Technology, Zewail City**
